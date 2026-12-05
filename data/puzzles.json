@@ -9382,5 +9382,107 @@
         "answer": "a"
       }
     ]
+  },
+  {
+    "number": 93,
+    "date": "2027-02-03",
+    "period": "202610",
+    "rounds": [
+      {
+        "a": {
+          "code": "01.1.7.1.10",
+          "name": "Cebolla",
+          "unit": "kg",
+          "from": 922.48,
+          "to": 3375.94,
+          "yoy": 266
+        },
+        "b": {
+          "code": "01.1.2.1.17",
+          "name": "Nalga",
+          "unit": "kg",
+          "from": 15191.59,
+          "to": 21831.87,
+          "yoy": 43.7
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "06.1.2.1.02",
+          "name": "Algodón",
+          "unit": "100 g",
+          "from": 1648.05,
+          "to": 1838.22,
+          "yoy": 11.5
+        },
+        "b": {
+          "code": "01.1.2.6.09",
+          "name": "Salame",
+          "unit": "kg",
+          "from": 20609.5,
+          "to": 27441.2,
+          "yoy": 33.1
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.4.4.01",
+          "name": "Huevos de gallina",
+          "unit": "Docena",
+          "from": 4050.41,
+          "to": 4121.92,
+          "yoy": 1.8
+        },
+        "b": {
+          "code": "01.2.2.1.01",
+          "name": "Agua sin gas",
+          "unit": "1,5 litros",
+          "from": 1472.34,
+          "to": 1789.64,
+          "yoy": 21.6
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.2.1.18",
+          "name": "Paleta",
+          "unit": "kg",
+          "from": 12018.19,
+          "to": 17156.95,
+          "yoy": 42.8
+        },
+        "b": {
+          "code": "01.1.2.1.08",
+          "name": "Carne picada común",
+          "unit": "kg",
+          "from": 7320.71,
+          "to": 10778.88,
+          "yoy": 47.2
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.2.1.1.02",
+          "name": "Café molido",
+          "unit": "500 g",
+          "from": 12120.17,
+          "to": 14713.72,
+          "yoy": 21.4
+        },
+        "b": {
+          "code": "01.1.9.1.01",
+          "name": "Sal fina",
+          "unit": "500 g",
+          "from": 1333.65,
+          "to": 1585.62,
+          "yoy": 18.9
+        },
+        "answer": "a"
+      }
+    ]
   }
 ]
