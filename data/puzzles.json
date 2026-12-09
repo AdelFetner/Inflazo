@@ -9790,5 +9790,107 @@
         "answer": "a"
       }
     ]
+  },
+  {
+    "number": 97,
+    "date": "2027-02-07",
+    "period": "202610",
+    "rounds": [
+      {
+        "a": {
+          "code": "01.1.7.1.31",
+          "name": "Zapallo anco",
+          "unit": "kg",
+          "from": 991.28,
+          "to": 4454.89,
+          "yoy": 349.4
+        },
+        "b": {
+          "code": "01.1.6.1.02",
+          "name": "Banana",
+          "unit": "kg",
+          "from": 2977.35,
+          "to": 2966.61,
+          "yoy": -0.4
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.1.6.1.09",
+          "name": "Limón",
+          "unit": "kg",
+          "from": 2376.62,
+          "to": 1826.57,
+          "yoy": -23.1
+        },
+        "b": {
+          "code": "02.1.2.1.01",
+          "name": "Vino común",
+          "unit": "Litro",
+          "from": 2197.14,
+          "to": 2361.62,
+          "yoy": 7.5
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.2.1.10",
+          "name": "Cuadril",
+          "unit": "kg",
+          "from": 14686.83,
+          "to": 21298.27,
+          "yoy": 45
+        },
+        "b": {
+          "code": "01.2.2.1.04",
+          "name": "Gaseosa base cola",
+          "unit": "1,5 litros",
+          "from": 2973.12,
+          "to": 3841.05,
+          "yoy": 29.2
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "05.6.1.1.11",
+          "name": "Jabón en polvo para ropa",
+          "unit": "800 g",
+          "from": 2610.23,
+          "to": 3562.23,
+          "yoy": 36.5
+        },
+        "b": {
+          "code": "01.1.2.1.17",
+          "name": "Nalga",
+          "unit": "kg",
+          "from": 15191.59,
+          "to": 21831.87,
+          "yoy": 43.7
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.7.1.26",
+          "name": "Tomate redondo",
+          "unit": "kg",
+          "from": 2998.37,
+          "to": 3594.7,
+          "yoy": 19.9
+        },
+        "b": {
+          "code": "01.1.1.3.01",
+          "name": "Arroz blanco simple",
+          "unit": "kg",
+          "from": 1702.33,
+          "to": 1996.62,
+          "yoy": 17.3
+        },
+        "answer": "a"
+      }
+    ]
   }
 ]
