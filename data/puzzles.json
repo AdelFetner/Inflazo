@@ -9892,5 +9892,107 @@
         "answer": "a"
       }
     ]
+  },
+  {
+    "number": 98,
+    "date": "2027-02-08",
+    "period": "202610",
+    "rounds": [
+      {
+        "a": {
+          "code": "01.1.7.1.19",
+          "name": "Papa",
+          "unit": "kg",
+          "from": 829.02,
+          "to": 2737.14,
+          "yoy": 230.2
+        },
+        "b": {
+          "code": "01.1.4.3.05",
+          "name": "Dulce de leche",
+          "unit": "400 g",
+          "from": 3202.71,
+          "to": 3966.76,
+          "yoy": 23.9
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.1.2.1.10",
+          "name": "Cuadril",
+          "unit": "kg",
+          "from": 14686.83,
+          "to": 21298.27,
+          "yoy": 45
+        },
+        "b": {
+          "code": "01.1.4.3.02",
+          "name": "Yogur firme",
+          "unit": "195 cc",
+          "from": 2314.42,
+          "to": 2621.92,
+          "yoy": 13.3
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.2.1.1.02",
+          "name": "Café molido",
+          "unit": "500 g",
+          "from": 12120.17,
+          "to": 14713.72,
+          "yoy": 21.4
+        },
+        "b": {
+          "code": "01.1.1.2.04",
+          "name": "Galletitas de agua envasadas",
+          "unit": "250 g",
+          "from": 1232.79,
+          "to": 1692.59,
+          "yoy": 37.3
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "05.6.1.1.08",
+          "name": "Detergente líquido",
+          "unit": "750 cc",
+          "from": 1744.73,
+          "to": 2211.54,
+          "yoy": 26.8
+        },
+        "b": {
+          "code": "01.1.4.2.08",
+          "name": "Queso sardo",
+          "unit": "kg",
+          "from": 21594.91,
+          "to": 28654.38,
+          "yoy": 32.7
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.4.2.06",
+          "name": "Queso pategrás",
+          "unit": "kg",
+          "from": 22226.88,
+          "to": 29367.34,
+          "yoy": 32.1
+        },
+        "b": {
+          "code": "01.1.2.2.01",
+          "name": "Pollo entero",
+          "unit": "kg",
+          "from": 3681.62,
+          "to": 4734.15,
+          "yoy": 28.6
+        },
+        "answer": "a"
+      }
+    ]
   }
 ]
