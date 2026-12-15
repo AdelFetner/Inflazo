@@ -10402,5 +10402,107 @@
         "answer": "a"
       }
     ]
+  },
+  {
+    "number": 103,
+    "date": "2027-02-13",
+    "period": "202610",
+    "rounds": [
+      {
+        "a": {
+          "code": "01.1.2.2.01",
+          "name": "Pollo entero",
+          "unit": "kg",
+          "from": 3681.62,
+          "to": 4734.15,
+          "yoy": 28.6
+        },
+        "b": {
+          "code": "01.1.7.1.19",
+          "name": "Papa",
+          "unit": "kg",
+          "from": 829.02,
+          "to": 2737.14,
+          "yoy": 230.2
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.7.2.04",
+          "name": "Arvejas secas remojadas",
+          "unit": "Lata 220 g",
+          "from": 862.78,
+          "to": 999.02,
+          "yoy": 15.8
+        },
+        "b": {
+          "code": "01.1.1.2.04",
+          "name": "Galletitas de agua envasadas",
+          "unit": "250 g",
+          "from": 1232.79,
+          "to": 1692.59,
+          "yoy": 37.3
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.2.1.12",
+          "name": "Hamburguesas congeladas",
+          "unit": "Env. 4 u",
+          "from": 5596.56,
+          "to": 8524.07,
+          "yoy": 52.3
+        },
+        "b": {
+          "code": "01.1.4.2.08",
+          "name": "Queso sardo",
+          "unit": "kg",
+          "from": 21594.91,
+          "to": 28654.38,
+          "yoy": 32.7
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.1.4.1.01",
+          "name": "Leche fresca entera sachet",
+          "unit": "Litro",
+          "from": 1591.71,
+          "to": 2078.53,
+          "yoy": 30.6
+        },
+        "b": {
+          "code": "01.1.7.2.08",
+          "name": "Tomate entero en conserva",
+          "unit": "Lata 230 g",
+          "from": 1240.43,
+          "to": 1541.48,
+          "yoy": 24.3
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.1.5.3.01",
+          "name": "Manteca",
+          "unit": "200 g",
+          "from": 3681.35,
+          "to": 4675.02,
+          "yoy": 27
+        },
+        "b": {
+          "code": "01.1.4.3.05",
+          "name": "Dulce de leche",
+          "unit": "400 g",
+          "from": 3202.71,
+          "to": 3966.76,
+          "yoy": 23.9
+        },
+        "answer": "a"
+      }
+    ]
   }
 ]
