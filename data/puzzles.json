@@ -10606,5 +10606,107 @@
         "answer": "a"
       }
     ]
+  },
+  {
+    "number": 105,
+    "date": "2027-02-15",
+    "period": "202611",
+    "rounds": [
+      {
+        "a": {
+          "code": "01.1.7.1.08",
+          "name": "Batata",
+          "unit": "kg",
+          "from": 1591.73,
+          "to": 3567.98,
+          "yoy": 124.2
+        },
+        "b": {
+          "code": "01.1.2.1.02",
+          "name": "Asado",
+          "unit": "kg",
+          "from": 13304.75,
+          "to": 16934.29,
+          "yoy": 27.3
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "06.1.2.1.02",
+          "name": "Algodón",
+          "unit": "100 g",
+          "from": 1718.75,
+          "to": 1982.53,
+          "yoy": 15.3
+        },
+        "b": {
+          "code": "01.1.8.1.01",
+          "name": "Azúcar",
+          "unit": "kg",
+          "from": 1180.34,
+          "to": 1625.47,
+          "yoy": 37.7
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.4.2.08",
+          "name": "Queso sardo",
+          "unit": "kg",
+          "from": 21824.27,
+          "to": 28756.76,
+          "yoy": 31.8
+        },
+        "b": {
+          "code": "01.1.7.1.17",
+          "name": "Lechuga",
+          "unit": "kg",
+          "from": 3258.34,
+          "to": 3666.92,
+          "yoy": 12.5
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.1.7.2.04",
+          "name": "Arvejas secas remojadas",
+          "unit": "Lata 220 g",
+          "from": 859.68,
+          "to": 994.04,
+          "yoy": 15.6
+        },
+        "b": {
+          "code": "01.2.2.1.01",
+          "name": "Agua sin gas",
+          "unit": "1,5 litros",
+          "from": 1513.66,
+          "to": 1864.2,
+          "yoy": 23.2
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.4.2.06",
+          "name": "Queso pategrás",
+          "unit": "kg",
+          "from": 22525.3,
+          "to": 29745.65,
+          "yoy": 32.1
+        },
+        "b": {
+          "code": "01.1.2.2.01",
+          "name": "Pollo entero",
+          "unit": "kg",
+          "from": 3642.98,
+          "to": 4744.12,
+          "yoy": 30.2
+        },
+        "answer": "a"
+      }
+    ]
   }
 ]
