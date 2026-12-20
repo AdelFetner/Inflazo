@@ -10912,5 +10912,107 @@
         "answer": "a"
       }
     ]
+  },
+  {
+    "number": 108,
+    "date": "2027-02-18",
+    "period": "202611",
+    "rounds": [
+      {
+        "a": {
+          "code": "01.1.7.1.08",
+          "name": "Batata",
+          "unit": "kg",
+          "from": 1591.73,
+          "to": 3567.98,
+          "yoy": 124.2
+        },
+        "b": {
+          "code": "01.1.4.2.08",
+          "name": "Queso sardo",
+          "unit": "kg",
+          "from": 21824.27,
+          "to": 28756.76,
+          "yoy": 31.8
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.1.4.4.01",
+          "name": "Huevos de gallina",
+          "unit": "Docena",
+          "from": 3964.04,
+          "to": 4147.56,
+          "yoy": 4.6
+        },
+        "b": {
+          "code": "01.1.5.3.01",
+          "name": "Manteca",
+          "unit": "200 g",
+          "from": 3827.25,
+          "to": 4820.55,
+          "yoy": 26
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "05.6.1.1.11",
+          "name": "Jabón en polvo para ropa",
+          "unit": "800 g",
+          "from": 2662.54,
+          "to": 3656.84,
+          "yoy": 37.3
+        },
+        "b": {
+          "code": "01.1.2.6.11",
+          "name": "Salchichón",
+          "unit": "kg",
+          "from": 9502.41,
+          "to": 12052.96,
+          "yoy": 26.8
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.1.2.1.17",
+          "name": "Nalga",
+          "unit": "kg",
+          "from": 16740.11,
+          "to": 21716.18,
+          "yoy": 29.7
+        },
+        "b": {
+          "code": "01.2.2.1.01",
+          "name": "Agua sin gas",
+          "unit": "1,5 litros",
+          "from": 1513.66,
+          "to": 1864.2,
+          "yoy": 23.2
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.1.1.2.04",
+          "name": "Galletitas de agua envasadas",
+          "unit": "250 g",
+          "from": 1257.3,
+          "to": 1704.65,
+          "yoy": 35.6
+        },
+        "b": {
+          "code": "01.1.4.1.01",
+          "name": "Leche fresca entera en sachet",
+          "unit": "Litro",
+          "from": 1561.92,
+          "to": 2163.62,
+          "yoy": 38.5
+        },
+        "answer": "b"
+      }
+    ]
   }
 ]
