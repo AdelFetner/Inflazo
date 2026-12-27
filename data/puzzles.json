@@ -11626,5 +11626,107 @@
         "answer": "a"
       }
     ]
+  },
+  {
+    "number": 115,
+    "date": "2027-02-25",
+    "period": "202611",
+    "rounds": [
+      {
+        "a": {
+          "code": "01.1.6.1.09",
+          "name": "Limón",
+          "unit": "kg",
+          "from": 3099.3,
+          "to": 2125.79,
+          "yoy": -31.4
+        },
+        "b": {
+          "code": "01.1.2.6.02",
+          "name": "Jamón cocido",
+          "unit": "kg",
+          "from": 17699.18,
+          "to": 21922.59,
+          "yoy": 23.9
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.8.1.01",
+          "name": "Azúcar",
+          "unit": "kg",
+          "from": 1180.34,
+          "to": 1625.47,
+          "yoy": 37.7
+        },
+        "b": {
+          "code": "01.2.1.1.12",
+          "name": "Yerba mate",
+          "unit": "500 g",
+          "from": 2430.54,
+          "to": 2758,
+          "yoy": 13.5
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.1.7.2.04",
+          "name": "Arvejas secas remojadas",
+          "unit": "Lata 220 g",
+          "from": 859.68,
+          "to": 994.04,
+          "yoy": 15.6
+        },
+        "b": {
+          "code": "01.1.4.2.06",
+          "name": "Queso pategrás",
+          "unit": "kg",
+          "from": 22525.3,
+          "to": 29745.65,
+          "yoy": 32.1
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "05.6.1.1.11",
+          "name": "Jabón en polvo para ropa",
+          "unit": "800 g",
+          "from": 2662.54,
+          "to": 3656.84,
+          "yoy": 37.3
+        },
+        "b": {
+          "code": "01.1.1.1.05",
+          "name": "Pan francés",
+          "unit": "kg",
+          "from": 3952.81,
+          "to": 5120.73,
+          "yoy": 29.5
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.1.6.1.11",
+          "name": "Manzana deliciosa",
+          "unit": "kg",
+          "from": 3443.9,
+          "to": 4217.08,
+          "yoy": 22.5
+        },
+        "b": {
+          "code": "01.1.5.3.01",
+          "name": "Manteca",
+          "unit": "200 g",
+          "from": 3827.25,
+          "to": 4820.55,
+          "yoy": 26
+        },
+        "answer": "b"
+      }
+    ]
   }
 ]
