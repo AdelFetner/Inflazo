@@ -11728,5 +11728,107 @@
         "answer": "b"
       }
     ]
+  },
+  {
+    "number": 116,
+    "date": "2027-02-26",
+    "period": "202611",
+    "rounds": [
+      {
+        "a": {
+          "code": "01.2.1.1.02",
+          "name": "Café molido",
+          "unit": "500 g",
+          "from": 12296.68,
+          "to": 14811.8,
+          "yoy": 20.5
+        },
+        "b": {
+          "code": "01.1.7.1.31",
+          "name": "Zapallo anco",
+          "unit": "kg",
+          "from": 1137.76,
+          "to": 4230.71,
+          "yoy": 271.8
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.6.1.13",
+          "name": "Naranja",
+          "unit": "kg",
+          "from": 1132.36,
+          "to": 1171.04,
+          "yoy": 3.4
+        },
+        "b": {
+          "code": "01.1.2.1.10",
+          "name": "Cuadril",
+          "unit": "kg",
+          "from": 16063.71,
+          "to": 21213.67,
+          "yoy": 32.1
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "05.6.1.1.11",
+          "name": "Jabón en polvo para ropa",
+          "unit": "800 g",
+          "from": 2662.54,
+          "to": 3656.84,
+          "yoy": 37.3
+        },
+        "b": {
+          "code": "01.2.2.1.01",
+          "name": "Agua sin gas",
+          "unit": "1,5 litros",
+          "from": 1513.66,
+          "to": 1864.2,
+          "yoy": 23.2
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.2.2.1.04",
+          "name": "Gaseosa base cola",
+          "unit": "1,5 litros",
+          "from": 3151.22,
+          "to": 3911.89,
+          "yoy": 24.1
+        },
+        "b": {
+          "code": "01.1.4.2.08",
+          "name": "Queso sardo",
+          "unit": "kg",
+          "from": 21824.27,
+          "to": 28756.76,
+          "yoy": 31.8
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "01.1.2.1.17",
+          "name": "Nalga",
+          "unit": "kg",
+          "from": 16740.11,
+          "to": 21716.18,
+          "yoy": 29.7
+        },
+        "b": {
+          "code": "01.1.2.6.09",
+          "name": "Salame",
+          "unit": "kg",
+          "from": 20986.24,
+          "to": 27454.89,
+          "yoy": 30.8
+        },
+        "answer": "b"
+      }
+    ]
   }
 ]
