@@ -11830,5 +11830,107 @@
         "answer": "b"
       }
     ]
+  },
+  {
+    "number": 117,
+    "date": "2027-02-27",
+    "period": "202611",
+    "rounds": [
+      {
+        "a": {
+          "code": "01.1.2.6.02",
+          "name": "Jamón cocido",
+          "unit": "kg",
+          "from": 17699.18,
+          "to": 21922.59,
+          "yoy": 23.9
+        },
+        "b": {
+          "code": "01.1.7.1.19",
+          "name": "Papa",
+          "unit": "kg",
+          "from": 940.91,
+          "to": 2280.88,
+          "yoy": 142.4
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "05.6.1.1.11",
+          "name": "Jabón en polvo para ropa",
+          "unit": "800 g",
+          "from": 2662.54,
+          "to": 3656.84,
+          "yoy": 37.3
+        },
+        "b": {
+          "code": "01.1.7.1.17",
+          "name": "Lechuga",
+          "unit": "kg",
+          "from": 3258.34,
+          "to": 3666.92,
+          "yoy": 12.5
+        },
+        "answer": "a"
+      },
+      {
+        "a": {
+          "code": "01.1.4.3.02",
+          "name": "Yogur firme",
+          "unit": "195 cc",
+          "from": 2271.66,
+          "to": 2683.86,
+          "yoy": 18.1
+        },
+        "b": {
+          "code": "01.1.5.1.02",
+          "name": "Aceite de girasol",
+          "unit": "1,5 litros",
+          "from": 5182.99,
+          "to": 7102.18,
+          "yoy": 37
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "12.1.3.1.04",
+          "name": "Pañales descartables",
+          "unit": "10 u",
+          "from": 4458.85,
+          "to": 4848.03,
+          "yoy": 8.7
+        },
+        "b": {
+          "code": "06.1.2.1.02",
+          "name": "Algodón",
+          "unit": "100 g",
+          "from": 1718.75,
+          "to": 1982.53,
+          "yoy": 15.3
+        },
+        "answer": "b"
+      },
+      {
+        "a": {
+          "code": "12.1.3.2.11",
+          "name": "Jabón de tocador",
+          "unit": "125 g",
+          "from": 1185.93,
+          "to": 1576.08,
+          "yoy": 32.9
+        },
+        "b": {
+          "code": "01.1.2.6.09",
+          "name": "Salame",
+          "unit": "kg",
+          "from": 20986.24,
+          "to": 27454.89,
+          "yoy": 30.8
+        },
+        "answer": "a"
+      }
+    ]
   }
 ]
